@@ -1,0 +1,419 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scene version="3.0.0">
+    <integrator type="path" />
+    <sensor type="perspective">
+        <float name="fov" value="45" />
+        <transform name="to_world">
+            <lookat origin="0, 0, 4" target="0, 0, 0" up="0, 1, 0" />
+        </transform>
+        <film type="hdrfilm">
+            <integer name="width" value="1920" />
+            <integer name="height" value="1080" />
+        </film>
+    </sensor>
+    <emitter type="directional">
+        <transform name="to_world">
+            <rotate x="1" angle="-45" />
+            <rotate y="0" angle="45" />
+        </transform>
+        <rgb name="irradiance" value="2, 2, 2" />
+    </emitter>
+    <bsdf type="diffuse" id="itu_concrete">
+        <rgb name="reflectance" value="0.8 0.8 0.8" />
+    </bsdf>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c7383">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c7383.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c73ab">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c73ab.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c7dae">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c7dae.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c7f0d">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c7f0d.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c7f8f">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c7f8f.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c7fe6">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c7fe6.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_2409fedc-738e-4528-9e77-82d85f102805">
+        <string name="filename" value="obj_files/buildingelement_2409fedc-738e-4528-9e77-82d85f102805.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_6fbb96c7-8df5-4180-83fe-7aa916290888">
+        <string name="filename" value="obj_files/buildingelement_6fbb96c7-8df5-4180-83fe-7aa916290888.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_b2321666-63b8-4c69-a129-6e1898f08374">
+        <string name="filename" value="obj_files/buildingelement_b2321666-63b8-4c69-a129-6e1898f08374.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c039">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c039.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c03a">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c03a.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c03c">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c03c.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c03d">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c03d.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c03f">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c03f.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c3">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c3.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c5">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c5.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c7">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c7.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0ca">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0ca.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0cf">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0cf.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0d0">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0d0.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0d3">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0d3.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a8993">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a8993.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="slab_3f504ba8-a00e-4dcf-9dd4-b1be47843542">
+        <string name="filename" value="obj_files/slab_3f504ba8-a00e-4dcf-9dd4-b1be47843542.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3c7d">
+        <string name="filename" value="obj_files/buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3c7d.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_d3ae7eae-fec9-4183-96e6-83d9801aa057">
+        <string name="filename" value="obj_files/buildingelement_d3ae7eae-fec9-4183-96e6-83d9801aa057.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="wall_57d4c870-a75d-4d92-9435-25a80a67c018">
+        <string name="filename" value="obj_files/wall_57d4c870-a75d-4d92-9435-25a80a67c018.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="wall_57d4c870-a75d-4d92-9435-25a80a67c01f">
+        <string name="filename" value="obj_files/wall_57d4c870-a75d-4d92-9435-25a80a67c01f.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a8659">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a8659.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a86a3">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a86a3.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="railing_d3ae7eae-fec9-4183-96e6-83d9801a86a0">
+        <string name="filename" value="obj_files/railing_d3ae7eae-fec9-4183-96e6-83d9801a86a0.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="stair_d21d7c3f-4ce3-4724-a546-1942e5900086">
+        <string name="filename" value="obj_files/stair_d21d7c3f-4ce3-4724-a546-1942e5900086.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_2409fedc-738e-4528-9e77-82d85f1016f0">
+        <string name="filename" value="obj_files/buildingelement_2409fedc-738e-4528-9e77-82d85f1016f0.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_d3ae7eae-fec9-4183-96e6-83d9801aa0d1">
+        <string name="filename" value="obj_files/buildingelement_d3ae7eae-fec9-4183-96e6-83d9801aa0d1.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0ce">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0ce.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a8658">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a8658.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a86a2">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a86a2.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="stair_30b25444-4fb2-49f2-badb-4c2758b07582">
+        <string name="filename" value="obj_files/stair_30b25444-4fb2-49f2-badb-4c2758b07582.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_6fbb96c7-8df5-4180-83fe-7aa916290721">
+        <string name="filename" value="obj_files/buildingelement_6fbb96c7-8df5-4180-83fe-7aa916290721.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0cc">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0cc.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3b31">
+        <string name="filename" value="obj_files/buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3b31.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3de5">
+        <string name="filename" value="obj_files/buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3de5.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0cb">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0cb.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c1fcb">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c1fcb.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c038">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c038.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0d1">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0d1.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a85da">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a85da.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="wall_57d4c870-a75d-4d92-9435-25a80a67c01c">
+        <string name="filename" value="obj_files/wall_57d4c870-a75d-4d92-9435-25a80a67c01c.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="wall_57d4c870-a75d-4d92-9435-25a80a67c023">
+        <string name="filename" value="obj_files/wall_57d4c870-a75d-4d92-9435-25a80a67c023.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="slab_57d4c870-a75d-4d92-9435-25a80a67c02b">
+        <string name="filename" value="obj_files/slab_57d4c870-a75d-4d92-9435-25a80a67c02b.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_e2957216-1836-47fd-a65c-32feec6fc0e9">
+        <string name="filename" value="obj_files/buildingelement_e2957216-1836-47fd-a65c-32feec6fc0e9.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a85db">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a85db.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="member_d3ae7eae-fec9-4183-96e6-83d9801a8990">
+        <string name="filename" value="obj_files/member_d3ae7eae-fec9-4183-96e6-83d9801a8990.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="railing_d3ae7eae-fec9-4183-96e6-83d9801a8977">
+        <string name="filename" value="obj_files/railing_d3ae7eae-fec9-4183-96e6-83d9801a8977.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="roof_e2957216-1836-47fd-a65c-32feec6fc386">
+        <string name="filename" value="obj_files/roof_e2957216-1836-47fd-a65c-32feec6fc386.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="stair_30b25444-4fb2-49f2-badb-4c2758b07581">
+        <string name="filename" value="obj_files/stair_30b25444-4fb2-49f2-badb-4c2758b07581.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c0">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c0.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c2">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c2.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="stair_d21d7c3f-4ce3-4724-a546-1942e59001bc">
+        <string name="filename" value="obj_files/stair_d21d7c3f-4ce3-4724-a546-1942e59001bc.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_6fbb96c7-8df5-4180-83fe-7aa91629070a">
+        <string name="filename" value="obj_files/buildingelement_6fbb96c7-8df5-4180-83fe-7aa91629070a.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_6fbb96c7-8df5-4180-83fe-7aa916290753">
+        <string name="filename" value="obj_files/buildingelement_6fbb96c7-8df5-4180-83fe-7aa916290753.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c7c20">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c7c20.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3c7e">
+        <string name="filename" value="obj_files/buildingelement_c6f400ab-7f50-41d4-b401-99c9a34a3c7e.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0cd">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0cd.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="wall_e62a923c-7052-413f-95a9-cc373db6894d">
+        <string name="filename" value="obj_files/wall_e62a923c-7052-413f-95a9-cc373db6894d.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c726d">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c726d.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c03e">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c03e.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c8">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c8.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c9">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c9.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0d7">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0d7.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0d2">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0d2.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="wall_e62a923c-7052-413f-95a9-cc373db682b4">
+        <string name="filename" value="obj_files/wall_e62a923c-7052-413f-95a9-cc373db682b4.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_212601f2-4d46-4dac-b952-206bb86c73a8">
+        <string name="filename" value="obj_files/buildingelement_212601f2-4d46-4dac-b952-206bb86c73a8.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_6fbb96c7-8df5-4180-83fe-7aa9162906d8">
+        <string name="filename" value="obj_files/buildingelement_6fbb96c7-8df5-4180-83fe-7aa9162906d8.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_6fbb96c7-8df5-4180-83fe-7aa9162906f7">
+        <string name="filename" value="obj_files/buildingelement_6fbb96c7-8df5-4180-83fe-7aa9162906f7.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="buildingelement_d3ae7eae-fec9-4183-96e6-83d9801a8dcf">
+        <string name="filename" value="obj_files/buildingelement_d3ae7eae-fec9-4183-96e6-83d9801a8dcf.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c1">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c1.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c4">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c4.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="column_57d4c870-a75d-4d92-9435-25a80a67c0c6">
+        <string name="filename" value="obj_files/column_57d4c870-a75d-4d92-9435-25a80a67c0c6.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+    <shape type="obj" id="roof_e2957216-1836-47fd-a65c-32feec6fc0e0">
+        <string name="filename" value="obj_files/roof_e2957216-1836-47fd-a65c-32feec6fc0e0.obj" />
+        <ref id="itu_concrete" />
+        <boolean name="face_normals" value="true" />
+    </shape>
+</scene>

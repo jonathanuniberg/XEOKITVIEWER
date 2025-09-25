@@ -1,0 +1,15 @@
+{
+    "name": "webportal",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+      "dev": "vite"
+    },
+    "dependencies": {
+      "@xeokit/xeokit-sdk": "^1.0.0"
+    },
+    "devDependencies": {
+      "vite": "^5.0.0"
+    }
+  }
+  

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>WEBportal</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      touch-action: none;
+    }
+
+    body {
+      display: grid;
+      grid-template-columns: 85% 15%;
+    }
+
+    #myCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    #info {
+      padding: 1rem;
+      background: #f8f8f8;
+      overflow-y: auto;
+    }
+
+    #antennaList li {
+      margin: 6px 0;
+    }
+
+    #antennaList input {
+      margin-left: 6px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="myCanvas"></canvas>
+  <div id="info">
+    <h1>Tools</h1>
+    <button id="addAntennaBtn">Antenne platzieren</button>
+    <ul id="antennaList"></ul>
+    <button id="runSimBtn">Berechnung starten</button>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
